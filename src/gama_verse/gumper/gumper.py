@@ -1166,6 +1166,9 @@ def verso_silabas_acentos_tipo(
     num_silabas = 0
     verso = aplicar_reemplazos_lectura(verso, contexto, line_number, log_replacements)
     verso_op = quitar_puntuacion(verso.lower()).strip().split(" ")
+    # A line without words (e.g. "..."): no syllables, no stresses
+    if not any(verso_op):
+        return verso, 0, [], ("", [], 0)
     acentos = []
     versos_amb = []
     palabra_final = verso_op[-1]
