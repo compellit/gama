@@ -1,3 +1,7 @@
+# ANONYMOUS REVIEW: this file contains a URL (BASE_URL) that reveals the
+# authors' identity. Reviewers who want to stay unaware of it should not read
+# further or open the URL. Running gama-verse-download does not display it.
+
 """gama-verse-download: download the large files (language model and vocabularies).
 
 They are saved to the folder given by GAMA_VERSE_DATA, or ~/.cache/gama-verse.

@@ -1,7 +1,5 @@
 # Gama
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24443052.svg)](https://doi.org/10.5281/zenodo.24443052)
-
 Galician Metrical Analyzer · 🦌
 
 Metrical scansion of Galician poetry. For each line of a poem, Gama gives the number of metrical syllables, the stressed syllables and the line type (e.g. *endecasílabo melódico puro*).
@@ -16,9 +14,9 @@ Scansion has two steps:
 
 Requires Python 3.10 or later. Development and testing are done on Linux (on Windows, you can use WSL).
 
+From the root of the repository:
+
 ```bash
-git clone https://github.com/compellit/gama
-cd gama
 pip install .
 ```
 
@@ -27,6 +25,8 @@ Some large files (the language model and the vocabularies, about 870 MB) are not
 ```bash
 gama-verse-download
 ```
+
+**Anonymous review:** the files are downloaded from a Hugging Face repository whose URL (in `src/gama_verse/download.py`) reveals the authors' identity. Running the command does not show it, but opening the URL in a browser, or reading it in the code, does.
 
 They are saved to `~/.cache/gama-verse`. To use a different folder, set the `GAMA_VERSE_DATA` environment variable (for both the download and the analysis).
 
@@ -98,12 +98,4 @@ The scansion module (`src/gama_verse/gumper/gumper.py`) is based on Jumper, whic
 
 ## Citation
 
-For the implementation in this repository:
-
-> Pablo Ruiz Fabo, Anxo Alonso Pérez, Xabier Suárez Cordero (2026). Gama: Galician Metrical Analyzer. CiTIUS, Universidade de Santiago de Compostela. https://doi.org/10.5281/zenodo.24443052
-
-For the approach:
-
-> Pablo Ruiz Fabo, Pauline Moreau, Anxo Alonso Pérez. (2026). Automatic Metrical Scansion of Galician Poetry: First Results. *Proceedings of PROPOR - 17th International Conference on Computational Processing of Portuguese*
-
-The version described in that paper is at [`gama-sym`](https://github.com/compellit/gama-sym). This package contains a later version of the code, the one used by the web interface at https://prf2.org/galapagos/.
+Omitted for anonymous review.

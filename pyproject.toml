@@ -9,11 +9,6 @@ description = "Metrical scansion of Galician poetry (GAMA, Galician Metrical Ana
 readme = "README.md"
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]
-authors = [
-    { name = "Pablo Ruiz Fabo" },
-    { name = "Anxo Alonso Pérez" },
-    { name = "Xabier Suárez Cordero" },
-]
 requires-python = ">=3.10"
 dependencies = [
     "kenlm==0.3.0",

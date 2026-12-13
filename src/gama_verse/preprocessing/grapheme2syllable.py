@@ -14,7 +14,7 @@ of the License, or (at your option) any later version.
 Adapted from José A. Mañas in Communications of the ACM 30(7), 1987.
 
 Initial Python implementation (for Spanish) by Javier Sober
-Current modifications by Pablo Ruiz.
+Current modifications by the authors of this package.
 """
 
 import logging

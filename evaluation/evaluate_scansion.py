@@ -18,7 +18,7 @@ verse and these columns:
 The optional ``workId`` and ``metSylls`` columns can also come from a separate
 METADATA file (TSV or .xlsx, same format), with the same lines in the same order.
 
-Two measures, as in Ruiz Fabo et al. (2026):
+Two measures, as in the published evaluation of this system:
 
 - stress pattern accuracy: the predicted stressed positions equal the gold ones
 - meter accuracy: the predicted number of metrical syllables equals the gold one

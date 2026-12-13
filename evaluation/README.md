@@ -48,12 +48,4 @@ Stress pattern accuracy for lines with each metrical license:
   has_no_diphth_across_word_b     19/ 24 (79.17%)
 ```
 
-These are the results of the best configuration on the test set in Ruiz Fabo, Moreau and Alonso Pérez (2026), Table 1 (88.1% stress-pattern match, 97.4% meter match). The predicted stress pattern is the same as in that evaluation for each of the 800 lines.
-
-The same system and test set are used as the symbolic baseline in Ruiz Fabo, Alonso Pérez, Rodríguez Fernández and Gamallo (2026). The stress-pattern accuracy there, 89.88% (Table 3), was obtained after correcting preprocessing errors by hand; without the corrections, it is 88.12% (Section 6), as above. The meter accuracy, 97.38%, is the same in both cases. The results per metrical license (Table 4) are also the same as above.
-
-## References
-
-Pablo Ruiz Fabo, Pauline Moreau, Anxo Alonso Pérez. (2026). Automatic Metrical Scansion of Galician Poetry: First Results. *Proceedings of PROPOR - 17th International Conference on Computational Processing of Portuguese*.
-
-Pablo Ruiz Fabo, Anxo Alonso Pérez, Pablo Rodríguez Fernández, Pablo Gamallo. (2026). Automatic Metrical Scansion of Poetry in a Low-Resource Setting. In *Proceedings of Shaping Multilingual, Multimodal AI for the Social Sciences and Humanities (LLMs4SSH) @ LREC 2026*, pp. 114–125. ELRA. https://doi.org/10.63317/4pzd6u7388jm
+These are the published results of this system on the test set (reference omitted for anonymous review). The predicted stress pattern is the same as in that evaluation for each of the 800 lines.
