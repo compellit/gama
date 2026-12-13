@@ -3,3 +3,7 @@ __pycache__/
 build/
 dist/
 .venv/
+
+# Editor and sync temporary files
+.~lock.*#
+*.insyncdl
