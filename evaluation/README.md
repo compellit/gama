@@ -4,26 +4,32 @@
 
 Each poem is preprocessed and scanned separately, with `gama_verse.scan()`, so the scansion context (neighbouring lines) comes from the same poem.
 
-## Test data
+## Data
 
-The test data are not in this repository. They can be shared upon request. A small amount of the material comes from unpublished editions of 19th-century text. We accessed these data under a reuse agreement with the data owners which does not allow us to redistribute publicly.
+The test and development data are in [`data/`](data/), with their provenance and license (CC BY-NC-SA 4.0) in [`data/README.md`](data/README.md). The annotation criteria are in [`data/annotation-criteria.md`](data/annotation-criteria.md).
 
-The test set has 800 lines from 34 poems. The annotation criteria are described in [`gama-sym`](https://github.com/compellit/gama-sym/blob/main/src/scansion/eval/data/annotation-criteria.md).
-
-Two files are needed:
+The test set has 800 lines from 34 poems. Two files are needed:
 
 - `gl_scansion_gold_test_010_corr.tsv`: one row per line, with columns `text` (original line), `nbrMetSyll` (number of metrical syllables) and `stressPattern` (stressed positions, e.g. `2 6 10`)
 - `merged_df_test_010.tsv`: the same lines in the same order, with poem IDs (`workId`), metrical syllabification with license annotations (`metSylls`) and other metadata
+
+The development set, `gl_scansion_gold_devtest_006.tsv` (2,065 lines), was used while developing Gama and is not needed to reproduce the results.
 
 ## Reproducing the published results
 
 After installing `gama-verse` and downloading its data (see the main [README](../README.md)), run from the repository root:
 
 ```bash
-python evaluation/evaluate_scansion.py gl_scansion_gold_test_010_corr.tsv --metadata merged_df_test_010.tsv -o scansion_eval.tsv
+bash evaluation/reproduce.sh
 ```
 
-The script needs `pandas`, besides `gama-verse`. With `-o`, the per-line results are written to a TSV file.
+The script runs `evaluate_scansion.py` on the test set in `data/`, writes the per-line results to `scansion_eval.tsv` (or to the path given as argument), and checks that the figures are the published ones: it ends with `OK` if they are and exits with an error if not. Without the check, the evaluation is:
+
+```bash
+python evaluation/evaluate_scansion.py evaluation/data/gl_scansion_gold_test_010_corr.tsv --metadata evaluation/data/merged_df_test_010.tsv -o scansion_eval.tsv
+```
+
+The script needs `pandas`, besides `gama-verse`.
 
 Output:
 

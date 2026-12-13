@@ -88,9 +88,13 @@ for row in gama_verse.scan(poem):
 
 `scan` returns one dict per line of verse, with the same keys as the command line columns (except `file`). It preprocesses the text prior to scansion. Call `gama_verse.preprocess` to get only the preprocessed text, without scansion, like `--prepro-only`. The resources are loaded on the first call and reused afterwards.
 
+## Evaluation
+
+[`evaluation/`](evaluation/) has the scansion test and development data, with their annotation criteria, and a script that reproduces the published results on the test set: `bash evaluation/reproduce.sh`. See [`evaluation/README.md`](evaluation/README.md).
+
 ## License
 
-The scansion module (`src/gama_verse/gumper/gumper.py`) is based on Jumper, which is used with its authors' permission. The rest is licensed under GPLv3. See [LICENSE](LICENSE).
+The scansion module (`src/gama_verse/gumper/gumper.py`) is based on Jumper, which is public, and modified here with its authors' permission. The data in [`evaluation/data/`](evaluation/data/) are licensed under CC BY-NC-SA 4.0 (see [its README](evaluation/data/README.md)). The rest is licensed under GPLv3. See [LICENSE](LICENSE).
 
 ## Citation
 
