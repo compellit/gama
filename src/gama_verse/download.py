@@ -14,9 +14,7 @@ import urllib.request
 
 from .preprocessing.normalization import normconfig
 
-# Built from parts so that the anonymization service does not mask the link,
-# which would break the download for reviewers.
-BASE_URL = "https" + "://" + "huggingface.co" + "/compellit/gama-verse-data/resolve/main/"
+BASE_URL = "https://huggingface.co/compellit/gama-verse-data/resolve/main/"
 FILES = [normconfig.LMPATH.name, normconfig.IVDICO.name, normconfig.IVDICO_ES.name]
 
 
